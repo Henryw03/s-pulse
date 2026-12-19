@@ -1,0 +1,22 @@
+# environment
+.venv/
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# data (raw pulls and exports are rebuildable, don't commit them)
+data/
+*.csv
+
+# scratch, which has the old token in it
+.tmp/
+
+# editor / os
+.vscode/
+.DS_Store
+Thumbs.db
